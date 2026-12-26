@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TipGuide 테스트 빌드</title>
+<link rel="icon" href="icon.png">
+<style>
+  :root { --ink:#1d2433; --sub:#5b6475; --line:#e6e2d8; --bg:#fbf8f1; --blue:#1f4fd8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif; }
+  .band { height:8px; background:linear-gradient(90deg,#d93a49 0 20%,#f2b632 20% 40%,#2a9d5c 40% 60%,#1f4fd8 60% 80%,#e86aa6 80% 100%); }
+  main { max-width:640px; margin:0 auto; padding:40px 20px 64px; }
+  header { display:flex; gap:16px; align-items:center; }
+  header img { width:72px; height:72px; border-radius:18px; }
+  h1 { font-size:28px; line-height:1.2; margin:0; }
+  header p { margin:4px 0 0; color:var(--sub); }
+  .btn { display:block; margin:28px 0 8px; padding:16px 20px; background:var(--blue); color:#fff; text-align:center; text-decoration:none; font-weight:700; font-size:18px; border-radius:14px; }
+  .btn:focus-visible { outline:3px solid #f2b632; outline-offset:3px; }
+  .meta { color:var(--sub); font-size:14px; text-align:center; margin:0; }
+  h2 { font-size:18px; margin:36px 0 8px; }
+  ul, ol { padding-left:20px; margin:0; }
+  li { margin:4px 0; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin-top:12px; }
+  code { font:13px/1.5 ui-monospace, Menlo, monospace; word-break:break-all; color:var(--sub); }
+  .en { color:var(--sub); }
+  footer { margin-top:40px; color:var(--sub); font-size:13px; }
+</style>
+</head>
+<body>
+<div class="band"></div>
+<main>
+  <header>
+    <img src="icon.png" alt="">
+    <div>
+      <h1>TipGuide</h1>
+      <p>걸으면 그 자리의 이야기를 들려주는 한국 여행 가이드<br><span class="en">A walking audio guide to Korea, in six languages</span></p>
+    </div>
+  </header>
+
+  <a class="btn" href="https://github.com/chaels7/tipguide-download/releases/latest/download/TipGuide.apk">Android APK 내려받기 · Download</a>
+  <p class="meta">버전 0.1.0 테스트 빌드 · 2026-12-26 · 80 MB · Android 8.0 이상</p>
+
+  <h2>이 빌드에 들어 있는 것</h2>
+  <div class="card">
+    <ul>
+      <li>서울 관광지 132곳, 이야기 지점 925개 (한국어·영어·일본어·중국어·스페인어·프랑스어)</li>
+      <li>걸으면서 다음 지점이 어느 방향인지 화살표와 음성으로 안내</li>
+      <li>이야기꾼 말투로 다시 쓴 해설, 꼭 먹어 볼 군것질거리 28가지</li>
+      <li>박물관 모드: 설명판 사진·QR·NFC로 전시물 찾기</li>
+      <li>오프라인 사용: 해설은 앱 안에 들어 있어요. 지도와 사진은 인터넷이 필요해요.</li>
+    </ul>
+  </div>
+
+  <h2>설치 방법</h2>
+  <div class="card">
+    <ol>
+      <li>안드로이드 폰에서 위 버튼을 눌러 APK 파일을 받아요.</li>
+      <li>받은 파일을 열고, "출처를 알 수 없는 앱 설치"를 묻는 창이 나오면 이 브라우저에 한 번 허용해요.</li>
+      <li>설치한 뒤 앱을 열고 언어를 고르면 돼요. 위치 권한은 걷기 안내를 시작할 때 물어봐요.</li>
+    </ol>
+  </div>
+
+  <h2>알아 둘 점</h2>
+  <div class="card">
+    <ul>
+      <li>정식 출시 전의 테스트용 빌드예요. Play 스토어 버전이 아니라서 자동 업데이트가 되지 않아요.</li>
+      <li>아이폰용은 아직 없어요.</li>
+      <li>앱 안 AI 기능(요약·질문)은 처음 쓸 때 모델을 따로 내려받는데, 이 빌드에서는 아직 받을 수 없어요.</li>
+    </ul>
+  </div>
+
+  <h2 class="en">In English</h2>
+  <div class="card en">
+    Test build for Android 8.0 or later. Tap the button, open the downloaded file and allow installation from your browser when asked. Includes 132 sights in Seoul with 925 story spots in Korean, English, Japanese, Chinese, Spanish and French. No iPhone version yet.
+  </div>
+
+  <footer>
+    파일 확인용 SHA-256<br>
+    <code>3ef747298403f59614fc99c8f2856503db817e9b6da74339d7cca5c1bfd671c2</code>
+  </footer>
+</main>
+</body>
+</html>
